@@ -4,7 +4,7 @@
     { "action": "external_directory", "resource": "*", "effect": "ask" },
     { "action": "external_directory", "resource": "~/lumicks/**", "effect": "allow" },
     { "action": "external_directory", "resource": "~/.conan2/**", "effect": "allow" },
-    { "action": "external_directory", "resource": "/tmp/opencode/**", "effect": "allow" },
+    { "action": "external_directory", "resource": "/private/var/folders/*/T/opencode/*", "effect": "allow" },
     { "action": "external_directory", "resource": "~/.config/opencode/skills/**", "effect": "allow" }
   ]
 }
