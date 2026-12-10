@@ -5,3 +5,6 @@ __pycache__/*
 
 # Machine-local overrides
 zsh-custom/local.zsh
+
+# Override global gitignore so this repo tracks its own AGENTS.md
+!AGENTS.md
