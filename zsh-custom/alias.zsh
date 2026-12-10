@@ -17,16 +17,12 @@ nvim-diff() { git diff --name-only | uniq | xargs -r nvim }
 
 alias svim='vim -u ~/SpaceVim/vimrc'
 
-# LazyVim - side-by-side Neovim distribution
-# Uses separate config in ~/.config/nvim-lazy
-alias lvim='NVIM_APPNAME=nvim-lazy nvim'
-alias nvim-lazy='NVIM_APPNAME=nvim-lazy nvim'
-
-# LazyVim helper functions (mirror of nvim-* functions)
-lvim-cpp() { find "$@" \( -name "*.cpp" -o -name "*.h" -o -name "*.hpp" \) -printf '%f\t%p\n' | sort | cut -f 2 | xargs -r env NVIM_APPNAME=nvim-lazy nvim }
-lvim-cmake() { find "$@" -name "CMakeLists.txt" | xargs -r env NVIM_APPNAME=nvim-lazy nvim }
-lvim-files() { find "$@" -type f -printf '%f\t%p\n' | sort | cut -f 2 | xargs -r env NVIM_APPNAME=nvim-lazy nvim }
-lvim-diff() { git diff --name-only | uniq | xargs -r env NVIM_APPNAME=nvim-lazy nvim }
+# Convenience aliases (LazyVim is now the default nvim config)
+alias lvim='nvim'
+lvim-cpp() { nvim-cpp "$@" }
+lvim-cmake() { nvim-cmake "$@" }
+lvim-files() { nvim-files "$@" }
+lvim-diff() { nvim-diff "$@" }
 
 case "$OSTYPE" in
   linux*)

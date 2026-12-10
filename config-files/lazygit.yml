@@ -1,7 +1,7 @@
 os:
-  edit: 'NVIM_APPNAME=nvim-lazy nvim {{filename}}'
-  editAtLine: 'NVIM_APPNAME=nvim-lazy nvim +{{line}} {{filename}}'
-  openDirInEditor: 'NVIM_APPNAME=nvim-lazy nvim {{dir}}'
+  edit: 'nvim {{filename}}'
+  editAtLine: 'nvim +{{line}} {{filename}}'
+  openDirInEditor: 'nvim {{dir}}'
 git:
   diffRenderers:
     - colorArg: always

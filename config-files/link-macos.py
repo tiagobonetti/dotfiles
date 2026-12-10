@@ -10,16 +10,10 @@ CONFIGS = {
         {"dotfile": "gitignore-global", "symlink": ".config/git/ignore"},
     ],
     "zsh": [{"dotfile": "zshrc", "symlink": ".zshrc"}],
-    "neovim-vim": [
+    "neovim": [
         {
-            "dotfile": "init.vim",
-            "symlink": ".config/nvim/init.vim",
-        }
-    ],
-    "neovim-lua": [
-        {
-            "dotfile": "init.lua",
-            "symlink": ".config/nvim/init.lua",
+            "dotfile": "nvim",
+            "symlink": ".config/nvim",
         }
     ],
     "spacevim": [

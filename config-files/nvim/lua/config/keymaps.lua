@@ -29,5 +29,5 @@ end, { desc = "Grep current word" })
 map("n", "<leader>ws", ":%s/\\<<C-r><C-w>\\>/", { desc = "Substitute current word" })
 
 -- Edit config
-map("n", "<leader>vr", "<cmd>e ~/.config/nvim-lazy/lua/config/options.lua<cr>", { desc = "Edit LazyVim config" })
+map("n", "<leader>vr", "<cmd>e ~/.config/nvim/lua/config/options.lua<cr>", { desc = "Edit LazyVim config" })
 map("n", "<leader>vs", "<cmd>source $MYVIMRC<cr>", { desc = "Source config" })

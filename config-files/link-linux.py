@@ -10,7 +10,7 @@ LINKS_DICT = {
     "gitconfig": ".gitconfig",
     "gitignore-global": ".config/git/ignore",
     "zshrc": ".zshrc",
-    "init.vim": ".config/nvim/init.vim",
+    "nvim": ".config/nvim",
     "spacevim-init.toml": ".SpaceVim.d/init.toml",
     "ideavimrc": ".ideavimrc",
     "opencode-config.json": ".config/opencode/opencode.json",
