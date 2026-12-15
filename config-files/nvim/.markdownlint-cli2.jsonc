@@ -3,6 +3,10 @@
 {
   "config": {
     // Disable MD013 (line-length) warnings on long bullets, links, and Markdown tables
-    "MD013": false
+    "MD013": false,
+    // Allow duplicate headings under different parent sections (only flag duplicate siblings)
+    "MD024": {
+      "siblings_only": true
+    }
   }
 }
