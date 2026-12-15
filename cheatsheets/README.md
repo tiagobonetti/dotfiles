@@ -14,3 +14,21 @@ Place the cursor on the link and press `gd` (marksman LSP). Works for `[text](ot
 
 - `gf` opens non-Markdown local files (e.g. `[script](../scripts/foo.py)`).
 - `<C-o>` jumps back.
+
+### Fold Markdown sections
+
+Folds follow headings and fenced code blocks (Treesitter). Files open fully unfolded.
+
+- `za` — Toggle fold under cursor
+- `zc` / `zo` — Close / open fold under cursor
+- `zC` / `zO` — Close / open all nested folds under cursor
+- `zM` / `zR` — Close / open all folds in the file
+- `zm` / `zr` — Fold one level more / less across the file
+
+### Spell check
+
+- `z=` — Show suggestions for the word under cursor; type the number and press Enter
+- `zg` — Add the word under cursor to the dictionary (`zw` marks it as wrong)
+- `zug` — Undo a `zg` addition
+- `]s` / `[s` — Jump to next / previous misspelled word
+- `<Space>us` — Toggle spell check (enabled by default)
